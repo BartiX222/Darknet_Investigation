@@ -1,0 +1,3 @@
+level 1 : 4
+level 2 : cien
+level 3 : trzeba zamienić 4 w url na 67
